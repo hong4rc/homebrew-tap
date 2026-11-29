@@ -8,23 +8,23 @@ class Starchip < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/hong4rc/starchip/releases/download/v0.1.0/starchip-macos-apple-silicon.tar.gz"
-      sha256 "cc1f205d335295a8a03ebaae2b4bb9a707f6c2dbdb831548620f71a6d23b7717"
+      url "https://github.com/hong4rc/starchip/releases/download/v0.1.1/starchip-macos-apple-silicon.tar.gz"
+      sha256 "c483a6d9bd2aa9d3228cbe95a8e52c8bf5f54bf493cca724303abc1d97bc6d5f"
     end
     on_intel do
-      url "https://github.com/hong4rc/starchip/releases/download/v0.1.0/starchip-macos-intel.tar.gz"
-      sha256 "7a1439c479ef8f194194adea4832f856f5ec5507728251ba0a5aa14f8ca0cb6d"
+      url "https://github.com/hong4rc/starchip/releases/download/v0.1.1/starchip-macos-intel.tar.gz"
+      sha256 "cf2c8465bbc43654346d1d559c4036e1942f1df04c95f2a0b877e4be8eaf9f7e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hong4rc/starchip/releases/download/v0.1.0/starchip-linux-arm64.tar.gz"
-      sha256 "76a8cabeee45aca0c6dbe81d73b980d94b17abf7320218d9155f8e3c7469d150"
+      url "https://github.com/hong4rc/starchip/releases/download/v0.1.1/starchip-linux-arm64.tar.gz"
+      sha256 "723d9c2088b04e069aa303b5e16fbd349f68759f18ee6855be8e98b8f268d209"
     end
     on_intel do
-      url "https://github.com/hong4rc/starchip/releases/download/v0.1.0/starchip-linux-amd64.tar.gz"
-      sha256 "d2ed6ca9ee5abd3aa1f9dfd1a8e469a652326c970c6f850239475ffd819f7f09"
+      url "https://github.com/hong4rc/starchip/releases/download/v0.1.1/starchip-linux-amd64.tar.gz"
+      sha256 "8d21403f971fcc88c3a479f47370f71a8f306f67d2fb1800160a2464e206ff2f"
     end
   end
 
