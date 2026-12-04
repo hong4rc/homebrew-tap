@@ -1,6 +1,6 @@
 cask "glowkey" do
-  version "0.1.0"
-  sha256 "f8097638cef26376ea3b9760225e9bf5cd4b163d4e9f1d5fc2ea3eb2a9cc9dbe"
+  version "0.2.0"
+  sha256 "43bfe14972cfb43cbaa95bf01fd07d0b17af7f9beb9f37a019a5692a7647b431"
 
   url "https://github.com/hong4rc/glowkey/releases/download/v#{version}/GlowKey-#{version}.dmg"
   name "GlowKey"
@@ -26,15 +26,17 @@ cask "glowkey" do
   ]
 
   caveats <<~EOS
-    GlowKey is signed ad-hoc rather than notarized, so macOS will refuse to open
-    it until you clear the quarantine flag once:
+    GlowKey is signed with the project's own certificate, not notarized by
+    Apple, so macOS will refuse to open it until you clear the quarantine flag
+    once:
 
       xattr -dr com.apple.quarantine /Applications/GlowKey.app
 
     It then needs Accessibility permission (System Settings > Privacy & Security
     > Accessibility) to wrap your keyboard layout. The app asks on first launch.
 
-    That grant is keyed to the code signature, so a future `brew upgrade` will
-    drop it and you will be asked again.
+    The grant follows that certificate, so later upgrades keep it. Version 0.1.0
+    was signed differently: if GlowKey keeps waiting for the permission while
+    the switch is on, remove it from the list and add it again.
   EOS
 end
