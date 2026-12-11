@@ -19,6 +19,7 @@ formula from a tap outside the official ones until you trust the tap.
 |---|---|
 | `brew install hong4rc/tap/git-vanity` | Generate Git commit hashes matching a custom hex pattern — make a commit start with `cafe`, `dead`, `c0ffee`. |
 | `brew install --cask hong4rc/tap/glowkey` | A Vietnamese input method for macOS, in the style of UniKey. Telex, VNI and Simple Telex, a per-app ignore list, macros. |
+| `brew install --cask hong4rc/tap/fract` | A tiling window manager for macOS that understands AeroSpace configs: workspaces, keyboard control, layouts that survive restarts. The cask clears the quarantine flag, so it opens without the "cannot verify" prompt; then allow it under Accessibility and run `fract enable on`. |
 | `brew install hong4rc/tap/dpi-bypass` | Bypass DPI / SNI blocking (for example blocked Steam) with no driver and no admin rights. Installing through Homebrew avoids the macOS "cannot verify" prompt. Run `dpi-bypass` in a terminal. |
 | `brew install hong4rc/tap/arcade` | A tmux-style terminal multiplexer: sessions that keep running, windows, split panes, copy mode and notifications. After an upgrade run `arcade kill-server` once. |
 | `brew install hong4rc/tap/starchip` | A fast zsh prompt in Rust, in place of starship: git status in the background, 15 themes, Nerd Font icons, vi mode, transient and instant prompt. Then add `eval "$(starchip init zsh)"` to `~/.zshrc`. |
