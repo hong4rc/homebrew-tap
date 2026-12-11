@@ -8,15 +8,15 @@ class Arcade < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/hong4rc/arcade/releases/download/v0.1.6/arcade-macos-apple-silicon.tar.gz"
-      sha256 "49462bb39551a75650fb0d9931fa42b269eb944aaef8a91b34217ce01d0dc707"
+      url "https://github.com/hong4rc/arcade/releases/download/v0.1.7/arcade-macos-apple-silicon.tar.gz"
+      sha256 "5c914c0cdf6129a6e2664cc164cb3ad225145330b8ba3bc587449b15001c4267"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hong4rc/arcade/releases/download/v0.1.6/arcade-linux-arm64.tar.gz"
-      sha256 "18953bfb1fddb9b55bccbd116372175b33ad1ef6f47eafc052a845d95f6b9c5e"
+      url "https://github.com/hong4rc/arcade/releases/download/v0.1.7/arcade-linux-arm64.tar.gz"
+      sha256 "a607c160c36a30395700ad6407ee6e611cd56a616b9653a57fed1683ca03bd72"
     end
     on_intel do
       url "https://github.com/hong4rc/arcade/releases/download/v0.1.4/arcade-linux-amd64.tar.gz"
